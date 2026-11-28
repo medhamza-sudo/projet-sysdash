@@ -1,7 +1,10 @@
 #!/usr/bin/env bash
 #projet-sysdash
 
-
+error() {
+	echo "Erreur" >&2; }
+	trap 'echo "" >&2; echo "Signal INT/TERM" >&2; exit 1' INT TERM 
+	
 sysdash_help() {
 echo "sysdash help:"
 echo "Options :" 
@@ -40,6 +43,6 @@ a) lecture_proc ;;
 b) analyse_logs ;;
 c) audit_permissions ;;
 d) exit 0 ;;
-*) echo "Error";;
+*) error ;;
 esac
 done
