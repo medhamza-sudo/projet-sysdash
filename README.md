@@ -3,7 +3,7 @@
 Tableau de bord en ligne de commande en Bash sous Linux / WSL2 pour consulter /proc, analyser les journaux /var/log, auditer les permissions et gerer les erreurs et signaux.
 
 ## Membres du groupe
-- Mohamed Hamza ABOUELOUAFA
+- ABOUELOUAFA Mohamed Hamza
 - MAJDI Amine
 - MOHCINE Mohamed Amine
 
